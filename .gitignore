@@ -1,0 +1,10 @@
+node_modules
+.env
+
+# Replit specific
+.replit
+.breakpoints
+.upm
+.config
+.cache
+.local
